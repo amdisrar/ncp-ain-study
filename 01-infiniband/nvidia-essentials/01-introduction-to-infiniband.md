@@ -1,7 +1,6 @@
 # Unit 1 — Introduction to InfiniBand
 
 **Course:** NVIDIA InfiniBand Essentials  
-**Status:** Lesson completed on 2026-12-04; assessment pending.
 
 ## 1. What is InfiniBand?
 
