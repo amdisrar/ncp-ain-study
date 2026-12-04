@@ -1,0 +1,11 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pcap
+*.pcapng
+__pycache__/
+.venv/
+.DS_Store
